@@ -1,0 +1,17 @@
+{
+  "$schema": "https://verdite.org/schema/verdite-mods-1.json",
+  "mods": [
+    {
+      "id": "rurufon-outfits",
+      "game": "zeptar",
+      "summary": "New clothes for Rurufon: a maid uniform, or Emilia's dress from Re:Zero.",
+      "about": "Rurufon keeps her scythe, horns, face and animations, and wears one of two new outfits wherever you meet her.\n\nChoose Maid or Emilia with the Outfit setting on the Mods page. A new outfit shows after you restart Zeptar.",
+      "categories": ["graphics"],
+      "screenshots": [
+        { "file": "rurufon-outfits/pictures/maid.jpg", "caption": "Maid" },
+        { "file": "rurufon-outfits/pictures/emilia.jpg", "caption": "Emilia" }
+      ],
+      "download": "rurufon-outfits*.stmod"
+    }
+  ]
+}
