@@ -1,0 +1,3 @@
+.godot/
+# Verdot itself: copy its godot/addons here to open the project
+/addons/

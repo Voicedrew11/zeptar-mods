@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+
+config/name="Rurufon Outfits"
+config/features=PackedStringArray("4.7")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/verdot/plugin.cfg")
+
+[verdot]
+
+game="zeptar"
