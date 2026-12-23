@@ -1,11 +1,11 @@
 {
   "game": "zeptar",
   "name": "Rurufon Outfits",
-  "version": "1.0",
+  "version": "1.1",
   "author": "Voicedrew11",
   "description": "New clothes for Rurufon: a maid uniform, or Emilia's dress.",
   "settings": [
-    {"key": "outfit", "label": "Outfit", "help": "Seen the next time you come where she is.", "type": "choice", "choices": ["Maid", "Emilia"], "default": 0}
+    {"key": "outfit", "label": "Outfit", "help": "Changes once you are in play. Seen when Zeptar starts again.", "type": "choice", "choices": ["Maid", "Emilia"], "default": 0}
   ],
-  "plugin": {"linux-x64": "bin/linux-x64/rurufon_outfits.so", "windows-x64": "bin/windows-x64/rurufon_outfits.dll"}
+  "script": "scripts/main.gd"
 }
