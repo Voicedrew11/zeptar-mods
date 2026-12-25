@@ -11,12 +11,13 @@ turn it on under F1 > Mods and start once more.
 
 ## Rurufon Outfits
 
-| Maid | Emilia |
-| --- | --- |
-| ![Rurufon in a maid uniform](rurufon-outfits/pictures/maid.jpg) | ![Rurufon in Emilia's dress](rurufon-outfits/pictures/emilia.jpg) |
+| Maid | Emilia | Santa |
+| --- | --- | --- |
+| ![Rurufon in a maid uniform](rurufon-outfits/pictures/maid.jpg) | ![Rurufon in Emilia's dress](rurufon-outfits/pictures/emilia.jpg) | ![Rurufon in a Santa costume](rurufon-outfits/pictures/santa.jpg) |
 
-New clothes for Rurufon, in every area she is in: a maid uniform, or Emilia's dress from Re:Zero. Pick one with **Outfit**
-on the Mods page while you play, then start Zeptar again to see it. Turn the mod off for her own clothes.
+New clothes for Rurufon, in every area she is in: a maid uniform, Emilia's dress from Re:Zero, or a Santa costume.
+Pick one with **Outfit** on the Mods page while you play, then start Zeptar again to see it. Turn the mod off for her own
+clothes.
 
 The mod has a script, so Zeptar leaves it off until you turn it on.
 

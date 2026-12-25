@@ -4,7 +4,7 @@
 ## one's are copied there, for the next start.
 extends ZeptarModBehavior
 
-const OUTFITS: Array[String] = ["maid", "emilia"] # (in the order of mod.json's choices)
+const OUTFITS: Array[String] = ["maid", "emilia", "santa"] # (in the order of mod.json's choices)
 const FILES: Array[String] = [
 	"CHR1/M17.T/0005.delta", "CHR1/M17.T/0006.delta", # her model and textures in the Screeching Area
 	"CHR2/M26.T/0005.delta", "CHR2/M26.T/0006.delta", # the Undead Layer
