@@ -3,9 +3,9 @@
   "name": "Rurufon Outfits",
   "version": "1.2",
   "author": "Voicedrew11",
-  "description": "New clothes for Rurufon: a maid uniform, Emilia's dress, or a Santa costume.",
+  "description": "New clothes for Rurufon: a maid uniform, Emilia's dress, a Santa costume, or a shrine maiden's hakama.",
   "settings": [
-    {"key": "outfit", "label": "Outfit", "help": "Changes once you are in play. Seen when Zeptar starts again.", "type": "choice", "choices": ["Maid", "Emilia", "Santa"], "default": 0}
+    {"key": "outfit", "label": "Outfit", "help": "Changes once you are in play. Seen when Zeptar starts again.", "type": "choice", "choices": ["Maid", "Emilia", "Santa", "Shrine Maiden"], "default": 0}
   ],
   "script": "scripts/main.gd"
 }

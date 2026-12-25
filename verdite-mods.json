@@ -4,13 +4,14 @@
     {
       "id": "rurufon-outfits",
       "game": "zeptar",
-      "summary": "New clothes for Rurufon: a maid uniform, Emilia's dress from Re:Zero, or a Santa costume.",
-      "about": "Rurufon keeps her scythe, horns, face and animations, and wears one of three new outfits wherever you meet her.\n\nChoose Maid, Emilia or Santa with the Outfit setting on the Mods page. A new outfit shows after you restart Zeptar.",
+      "summary": "New clothes for Rurufon: a maid uniform, Emilia's dress from Re:Zero, a Santa costume, or a shrine maiden's hakama.",
+      "about": "Rurufon keeps her scythe, horns, face and animations, and wears one of four new outfits wherever you meet her.\n\nChoose Maid, Emilia, Santa or Shrine Maiden with the Outfit setting on the Mods page. A new outfit shows after you restart Zeptar.",
       "categories": ["graphics"],
       "screenshots": [
         { "file": "rurufon-outfits/pictures/maid.jpg", "caption": "Maid" },
         { "file": "rurufon-outfits/pictures/emilia.jpg", "caption": "Emilia" },
-        { "file": "rurufon-outfits/pictures/santa.jpg", "caption": "Santa" }
+        { "file": "rurufon-outfits/pictures/santa.jpg", "caption": "Santa" },
+        { "file": "rurufon-outfits/pictures/shrine.jpg", "caption": "Shrine Maiden" }
       ],
       "download": "rurufon-outfits*.stmod"
     }
